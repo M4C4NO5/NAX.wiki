@@ -1,3 +1,3 @@
 # Sprint 1
-## Weekly 1
+## Weekly 1 - 31/01
 Last week we came up with ideas for the project and chose the one we liked the most. Also, we designed the product vision, sprint planning in Notion using Kanban table, chose the color palette, and made a basic workflow diagram for the core functionality of the application. This week we are going to make the mockup for the application in its main views, also will make the scheme for the DB and start development. For the time being we don’t see any glaring problems so we are pretty confident about this coming week.
