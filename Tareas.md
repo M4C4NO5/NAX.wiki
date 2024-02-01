@@ -1,3 +1,4 @@
+# First task: Product Vision Board
 Is a product for users who have the desire to better their lives by improving their habits and personal integrity.
 It is called NAX and is a web application  that allows the user to develop and keep their good habits or goals.
 Unlike Notion our product is designed to keep record of past days/weeks habits to compare with their current day/week and it constantly reminds the user of their progress.
