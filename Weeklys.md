@@ -21,8 +21,8 @@
 
 ### Miguel Salinas:
 
-1:
+1: The last week, i learned about SCRUM methodology, later, as a team we selected a color palette and we did the to-do table using Notion
 
-2:
+2: I am going to learned about fronted concepts and DJANGO utilities. Because i want to apply that knowledge on NAX.
 
-3:
+3: I have not worked with DJANGO yet, it is worrying me, but i will learn it
