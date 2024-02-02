@@ -9,7 +9,9 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 
 # Functional Requirements
 -The web app shall display daily habits.
+
 -The web app shall track habit completion throughout the week.
+
 -The web app shall have a way to create each daily habit.
 -The web app shall have a way to create each weekly habit.
 -The web app shall remind users about their daily habits.
