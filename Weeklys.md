@@ -1,3 +1,28 @@
 # Sprint 1
 ## Weekly 1 - 31/01
-Last week we came up with ideas for the project and chose the one we liked the most. Also, we designed the product vision, sprint planning in Notion using Kanban table, chose the color palette, and made a basic workflow diagram for the core functionality of the application. This week we are going to make the mockup for the application in its main views, also will make the scheme for the DB and start development. For the time being we don’t see any glaring problems so we are pretty confident about this coming week.
+1.What did you do last week?
+2.What will you do this week?
+3.Is there any obstacle?
+
+### Daniel Arango:
+1: Last week we met and did the sprint planning for this first sprint, then as a team chose the main color palette, also started with the mockup for the basic views.
+
+2: We will finish the mockup and start development when we have all requirements and everything well defined.
+
+3: Since i have not worked with Django in a while i will have to get up to speed with it. Also my skills with design are very arcaic, so i will work harder with ideas for the mockup.
+
+### Daniel Correa:
+
+1:
+
+2:
+
+3:
+
+### Miguel Salinas
+
+1:
+
+2:
+
+3:
