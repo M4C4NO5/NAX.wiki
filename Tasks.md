@@ -5,7 +5,7 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 
 
 
-![imagen_2024-01-25_203844637](https://github.com/M4C4NO5/NAX/assets/115575442/62a8d576-1f5e-4bf4-8d6c-5d0135044bdb)
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/a53b6662-430b-435a-84e0-ae5f91b0b1f5)
 
 # Functional Requirements
 - The web app shall display daily habits.
