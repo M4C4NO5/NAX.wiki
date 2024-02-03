@@ -25,3 +25,7 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 - The web app could be able to integrate a calendar from Google calendar API.
 
 - The web app could display weekly habits.
+
+# Domain Model
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/c257dab4-3264-4a46-92d5-0ae2e78d9d46)
+
