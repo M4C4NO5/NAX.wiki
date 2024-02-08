@@ -1,28 +1,50 @@
 # Sprint 1
-## Weekly 1 - 31/01
-1.What did you do last week?
-2.What will you do this week?
-3.Is there any obstacle?
+## Weekly 1 - 31/01/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
 
-### Daniel Arango:
-1: Last week we met and did the sprint planning for this first sprint, then as a team chose the main color palette, also started with the mock-up for the basic views.
+<details>
+<summary>Daniel Arango</summary>
 
-2: We will finish the mock-up and start development when we have all requirements and everything well defined.
+1. Last week we met and did the sprint planning for this first sprint, then as a team chose the main color palette, also started with the mock-up for the basic views.
 
-3: Since i have not worked with Django in a while i will have to get up to speed with it. Also my skills with design are very arcaic, so i will work harder with ideas for the mock-up.
+2. We will finish the mock-up and start development when we have all requirements and everything well defined.
 
-### Daniel Correa:
+3. Since i have not worked with Django in a while i will have to get up to speed with it. Also my skills with design are very arcaic, so i will work harder with ideas for the mock-up.
+</details>
 
-1: Last week, the entire team created a Kan-ban board in Notion to manage project tasks, documentation and requirements. We did a little and provisional Branding Manual. Personally, I did a workflow diagram for the main view of the page, the daily and weekly habit tracker; also, a basic schema of the Database fields these two tables must have.
+<details>
+<summary>Daniel Correa</summary>
 
-2: I'm going to help my teammates finish the Mock-up of the main view, review our tasks having all the requirements we wrote in class in mind, and start the development in its basic project structure.
+1. Last week, the entire team created a Kan-ban board in Notion to manage project tasks, documentation and requirements. We did a little and provisional Branding Manual. Personally, I did a workflow diagram for the main view of the page, the daily and weekly habit tracker; also, a basic schema of the Database fields these two tables must have.
 
-3: I haven't seen any major problem so far. Looking forward, I'm pretty confident about starting development.
+2. I'm going to help my teammates finish the Mock-up of the main view, review our tasks having all the requirements we wrote in class in mind, and start the development in its basic project structure.
 
-### Miguel Salinas:
+3. I haven't seen any major problem so far. Looking forward, I'm pretty confident about starting development.
+</details>
 
-1: Last week, I learned about SCRUM methodology, later, as a team we selected a color palette and we did the to-do table using Notion
+<details>
+<summary>Miguel Salinas</summary>
 
-2: I am going to learn about front-end concepts and DJANGO utilities. Because i want to apply that knowledge on NAX.
+1. Last week, I learned about SCRUM methodology, later, as a team we selected a color palette and we did the to-do table using Notion
 
-3: I have not worked with DJANGO yet, it is worrying me, but i will learn it
+2. I am going to learn about front-end concepts and DJANGO utilities. Because i want to apply that knowledge on NAX.
+
+3. I have not worked with DJANGO yet, it is worrying me, but i will learn it
+</details>
+
+## Weekly 2 - 7/02/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+
+<details>
+<summary>Daniel Correa</summary>
+
+1. Last week, we started development, specifically of basic components to re-use in many views of our application. I did the Daily To-Do component, in a list of tasks with their checkbox and a specific hour. For the moment it's only HTML and CSS with Tailwind, not integrated with Backend or additional functionality.
+
+2. We are all going to do the documentation needed for the 1st deliverable, as it's quite long, I'm not sure we will be able to do major advances in development, but, if there's time, we will start making a full view using the components we made.
+
+3. As I already said, I think documentation is somewhat long, so I'm hoping it doesn't affect us a lot in terms of time to develop.
+</details>
