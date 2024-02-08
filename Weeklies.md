@@ -60,3 +60,14 @@
 
 3. As I already said, I think documentation is somewhat long, so I'm hoping it doesn't affect us a lot in terms of time to develop.
 </details>
+
+<details>
+<summary>Miguel Salinas</summary>
+
+1.Last week, we started development, i designed the input bottom as component. For the moment we worked only HTML and CSS using Tailwind.
+
+2.We are going to create a documentation file for our project, I'm not sure, but i want to design and implement the DB. 
+
+3. Maybe documentation can limit us because it is too long. HTML and CSS are difficult for me, but i'm learning about it.
+</details>
+
