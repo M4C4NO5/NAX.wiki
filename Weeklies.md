@@ -12,6 +12,7 @@
 2. We will finish the mock-up and start development when we have all requirements and everything well defined.
 
 3. Since i have not worked with Django in a while i will have to get up to speed with it. Also my skills with design are very arcaic, so i will work harder with ideas for the mock-up.
+
 </details>
 
 <details>
@@ -40,6 +41,7 @@
 3. Is there any obstacle?
 
 <details>
+<summary>Daniel Arango</summary>
 
 1.Last week we finished the Mock-Up for the web app, then i got assigned with making some of the basic views for the app, so i learned some HTML and learned how to integrate it with CSS and Tailwind since that's what we agreed we would use; after learning a little i did the views, though there's still a lot of room for improvement.
 
