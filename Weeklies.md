@@ -45,7 +45,7 @@
 
 1. Last week we finished the Mock-Up for the web app, then i got assigned with making some of the basic views for the app, so i learned some HTML and learned how to integrate it with CSS and Tailwind since that's what we agreed we would use; after learning a little i did the views, though there's still a lot of room for improvement.
 
-2. This week we'll leave development aside since the deliverable is our priority, as soon as that's sorted out we will go back to development, but that won't be our priority this week.
+2. This week we'll leave development aside since the deliverable is our priority, as soon as that's sorted out we will go back to development.
 
 3. It turns out that i underestimated my ability to learn basic frontend software and keep all the other subjects afloat, so i'll have to work on that; also, the 1st deliverable is kind of long, so we'll have to dunk some time into it.
 
