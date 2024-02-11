@@ -1,7 +1,7 @@
 # 1. Introduction
 
 ## 1.1 Purpose
--insert text-
+Our software is a tool for people who want to change their habits in some way or other, be it by fomenting or discouraging certain actions/behaviors specified by the user.
 
 ## 1.2 Scope
 -insert text-
