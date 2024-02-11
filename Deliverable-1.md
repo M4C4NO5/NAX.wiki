@@ -4,7 +4,7 @@
 Our software is a tool for people who want to change their habits in some way or other, be it by fomenting or discouraging certain actions/behaviors specified by the user.
 
 ## 1.2 Scope
--insert text-
+NAX is a tool that provides yet another way of changing habits, this is done by providing the user with the tools to set the actions/behaviors they want to encourage, the web app will remind the users of their selected habits in a time period of their choosing between daily (x hours a day) or weekly (x times a week).
 
 ## 1.3 Product overview
 
