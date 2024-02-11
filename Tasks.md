@@ -49,5 +49,6 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 
 
 # Domain Model
-![image](https://github.com/M4C4NO5/NAX/assets/115575442/c257dab4-3264-4a46-92d5-0ae2e78d9d46)
 
+
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/076667e8-5f22-4ea8-adbb-8315b8349a7f)
