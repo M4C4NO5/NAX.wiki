@@ -8,7 +8,7 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 ![image](https://github.com/M4C4NO5/NAX/assets/115575442/a53b6662-430b-435a-84e0-ae5f91b0b1f5)
 
 # Functional Requirements
-# 
+
 
 - The web app shall display daily habits.
 - The web app shall track habit completion throughout the week.
@@ -32,7 +32,7 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 - If the user pays a membership, the web app could recommend strategies to implement habits powered by AI and based on the user’s data.
 
 # Prioritized Requirements
-# 
+
 
 - The web app shall display daily habits.
 - The web app shall track habit completion throughout the week.
