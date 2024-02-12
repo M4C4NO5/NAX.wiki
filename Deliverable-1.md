@@ -9,7 +9,7 @@ NAX is a tool that provides yet another way of changing habits, this is done by 
 ## 1.3 Product overview
 
 ### 1.3.1 Product perspective
--insert text-
+NAX Will be a mostly isolated product, it will be developed using Tailwind and Django, most of its interfaces and the like will be developed by our team, but we do plan to integrate the habit tracking with pre-existing services like Google Calendar, but mostly just recollecting data from our own DB and exporting to other calendars for easier user experience.
 
 ### 1.3.2 Product functions
 -insert text-
