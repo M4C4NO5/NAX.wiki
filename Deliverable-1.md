@@ -21,7 +21,11 @@ Our target group is people above 20 years of age that want to take control of th
 The biggest limitation is internet connectivity, since it will be necessary for the user to have internet access to be notified of the action/behaviors they have selected, we also rely heavily on the users will to actually change their lifestyle, since most users that use this kind of services will probably start ignoring them after a few days.
 
 ## 1.4 Definitions
--insert text-
+- **AI:** Artificial Intelligence. In this case, we are referring to an external AI, used to automatically generate valuable content to the application.
+- **API:** Application Programming Interface. Interface that brings an external given functionality or data to the application.
+- **Database:** Server where the application's data is stored for later reading in order to display something to the user.
+- **NAX:** Navigate, Achieve, eXcellence. Our slogan.
+- **TOS:** Terms Of Service. 
 
 # 2. References
 -insert text-
