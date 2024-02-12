@@ -18,7 +18,7 @@ NAX Will be a mostly isolated product, it will be developed using Tailwind and D
 Our target group is people above 20 years of age that want to take control of their routines, it is expected to have a minimum of technological knowledge such as be aware of how notifications and reminders work, so our product is pretty accessible since usually the people that would be interested in using our product fit the target group. 
 
 ### 1.3.4 Limitations
--insert text-
+The biggest limitation is internet connectivity, since it will be necessary for the user to have internet access to be notified of the action/behaviors they have selected, we also rely heavily on the users will to actually change their lifestyle, since most users that use this kind of services will probably start ignoring them after a few days.
 
 ## 1.4 Definitions
 -insert text-
