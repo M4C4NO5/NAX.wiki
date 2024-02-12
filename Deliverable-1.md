@@ -86,7 +86,11 @@ At first, we are only planning to have two external integrations in NAX. Which c
 - The web app should create a habit within 2 seconds under normal load conditions.
 
 ## 3.4 Performance requirements
--insert text-
+- The web app shall load the home page within 3 seconds after login, displaying all current habits and their completion statuses.
+- The web app shall save a user habit into DB within 2 seconds under normal conditions
+- The web app should optimize the database queries to retrieve habit data within 500 milliseconds ensuring fast response times for user interactions
+- The web app should support concurrent processing of at least 20 habit creation/deletion/editing requests per second, ensuring escality under heavy under interactions.
+- The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
 
 ## 3.5 Logical database requirements
 -insert text-
