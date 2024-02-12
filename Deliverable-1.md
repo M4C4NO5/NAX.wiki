@@ -55,7 +55,11 @@ The biggest limitation is internet connectivity, since it will be necessary for 
 - If the user pays a membership, the web app could recommend strategies to implement habits powered by AI and based on the user’s data.
 
 ## 3.3 Usability requirements
--insert text-
+- The web app shall be consistent in all the visual structure, using the same style and color palette
+- The web app shall load quickly in any device connected to the internet
+- The web app should provide clear feedback when actions are taken like add or delete a habit to confirm that the action was successful
+- The web app should control errors giving clear and useful error messages 
+- The web app should create a habit within 2 seconds under normal load conditions
 
 ## 3.4 Performance requirements
 -insert text-
