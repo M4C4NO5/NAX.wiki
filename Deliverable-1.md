@@ -28,12 +28,32 @@ The biggest limitation is internet connectivity, since it will be necessary for 
 - **TOS:** Terms Of Service. 
 
 # 2. References
--insert text-
+The cost of this project, besides all the time invested on it, it's mainly about usage of external APIs (like OpenAI to use GPT-3.5), pricing costs are measured in usage and amount of data. Prices here https://openai.com/pricing. Also, the server and hosting in which we would deploy the application has some cost, but NAX sees a free option more viable in the current phase.
+
+We haven't done any survey so far, but we personally know about many fellow students who feel stressed about not having enough time to do their responsibilities. And that's exactly what we want to help with, managing your time properly, you would even have time to rest, implement new habits of your liking and also identity by yourself toxic habits you have, to diminish or completely delete them from your daily life.
+
+In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
+- Django
+    - https://docs.djangoproject.com/en/5.0/
+- Django-Components (library-package)
+    - https://pypi.org/project/django-components/
+- HTML
+    - https://developer.mozilla.org/en-US/docs/Web/HTML
+- CSS
+    - https://developer.mozilla.org/en-US/docs/Web/CSS
+- Tailwind
+    - https://tailwindcss.com/docs/installation
+- JavaScript
+    - https://developer.mozilla.org/en-US/docs/Web/javascript
 
 # 3. Specific requirements
 
 ## 3.1 External interfaces
--insert text-
+At first, we are only planning to have two external integrations in NAX. Which can bring a lot of dynamism and comfort for the daily use of the application. Generating valuable content and integrating with other known and used applications, respectively.
+- OpenAI - GPT-3.5
+    - https://platform.openai.com/docs/introduction
+- Google Calendar API
+    - https://developers.google.com/calendar/api/guides/overview
 
 ## 3.2 Functions
 
