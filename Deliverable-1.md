@@ -15,7 +15,7 @@ NAX Will be a mostly isolated product, it will be developed using Tailwind and D
 -insert text-
 
 ### 1.3.3 User characteristics
--insert text-
+Our target group is people above 20 years of age that want to take control of their routines, it is expected to have a minimum of technological knowledge such as be aware of how notifications and reminders work, so our product is pretty accessible since usually the people that would be interested in using our product fit the target group. 
 
 ### 1.3.4 Limitations
 -insert text-
