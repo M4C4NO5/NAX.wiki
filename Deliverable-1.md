@@ -89,11 +89,12 @@ At first, we are only planning to have two external integrations in NAX. Which c
 - The web app shall load the home page within 3 seconds after login, displaying all current habits and their completion statuses.
 - The web app shall save a user habit into DB within 2 seconds under normal conditions
 - The web app should optimize the database queries to retrieve habit data within 500 milliseconds ensuring fast response times for user interactions
-- The web app should support concurrent processing of at least 20 habit creation/deletion/editing requests per second, ensuring escality under heavy under interactions.
+- The web app should support concurrent processing of at least 20 habit creation/deletion/editing requests per second, ensuring scalability under heavy under interactions.
 - The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
 
 ## 3.5 Logical database requirements
 -insert text-
 
 ## 3.6 Design constraints
--insert text-
+NAX is a project designed for being a website, that means it shall be responsive for both desktop and mobile. We will be using the last versions of any technology and library we use, trying to keep them up to date, but sometimes it will be inevitable to keep old versions in order to avoid a lot of re-programming.
+Also, we shall be aware of our own limitations due to knowledge and time, on that regard, we should prioritize tasks and keep them real and doable, avoiding very difficult implementations that are not part of the core functionality of the application, and try to do them only when the core is done.
