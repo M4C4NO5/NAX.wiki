@@ -93,7 +93,11 @@ At first, we are only planning to have two external integrations in NAX. Which c
 - The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
 
 ## 3.5 Logical database requirements
-We decided to create a habit entitie that allows users to create, update and delete habits. We 
+- The User entity must be related to habit entity in a 1 to 0 or many relationship, since a user can have up to 10 habits at once. 
+- The habit and task relationship must be 1 to 1 since this entity is to check and store when a habit has been completed.
+- Since the habit table will be the most frequently used, the system must be able to handle a lot of activity.
+- The user must be able to always have access to the habits it is connected with, since a user can check at any time.
+- Users must be constrained to only 15 habits in the first iteration to allow an easier handling of the database.
 
 ## 3.6 Design constraints
 NAX is a project designed for being a website, that means it shall be responsive for both desktop and mobile. We will be using the last versions of any technology and library we use, trying to keep them up to date, but sometimes it will be inevitable to keep old versions in order to avoid a lot of re-programming.
