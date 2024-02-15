@@ -80,10 +80,10 @@
 <details>
 <summary>Miguel Salinas</summary>
 
-1. Last week, we spend the most of time doing the documentation file. We set an idea to create our db structure.
+1. Last week, we spent most time working on the documentation. We set an idea to create our database.
 
-2. This week, we are going to create the form that allows users to create the daily habits. Also we want to finish de daily view.
+2. This week, we are going to create the form that allows users to create the daily habits. We also want to finish the daily view.
 
-3. i doubt my abilities, but i want to learn much over django and react to apply that knowledge into our project.
+3. I doubt my abilities, but i want to learn django and react to apply that knowledge into our project.
 
 </details>
