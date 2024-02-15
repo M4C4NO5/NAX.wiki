@@ -71,3 +71,19 @@
 3. Maybe documentation can limit us because it is too long. HTML and CSS are difficult for me, but i'm learning about it.
 </details>
 
+
+## Weekly 3 - 15/02/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+
+<details>
+<summary>Miguel Salinas</summary>
+
+1. Last week, we spend the most of time doing the documentation file. We set an idea to create our db structure.
+
+2. This week, we are going to create the form that allows users to create the daily habits. Also we want to finish de daily view.
+
+3. i doubt my abilities, but i want to learn much over django and react to apply that knowledge into our project.
+
+</details>
