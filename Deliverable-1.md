@@ -93,7 +93,7 @@ At first, we are only planning to have two external integrations in NAX. Which c
 - The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
 
 ## 3.5 Logical database requirements
--insert text-
+We decided to create a habit entitie that allows users to create, update and delete habits. We 
 
 ## 3.6 Design constraints
 NAX is a project designed for being a website, that means it shall be responsive for both desktop and mobile. We will be using the last versions of any technology and library we use, trying to keep them up to date, but sometimes it will be inevitable to keep old versions in order to avoid a lot of re-programming.
