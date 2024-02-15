@@ -54,3 +54,8 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 
 
 ![image](https://github.com/M4C4NO5/NAX/assets/115575442/076667e8-5f22-4ea8-adbb-8315b8349a7f)
+
+
+# High Level Design
+
+![Usuario](https://github.com/M4C4NO5/NAX/assets/139782321/beb5a712-ec0d-493e-a445-a98917b5aec0)
