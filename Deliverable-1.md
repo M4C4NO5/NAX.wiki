@@ -102,3 +102,6 @@ At first, we are only planning to have two external integrations in NAX. Which c
 ## 3.6 Design constraints
 NAX is a project designed for being a website, that means it shall be responsive for both desktop and mobile. We will be using the last versions of any technology and library we use, trying to keep them up to date, but sometimes it will be inevitable to keep old versions in order to avoid a lot of re-programming.
 Also, we shall be aware of our own limitations due to knowledge and time, on that regard, we should prioritize tasks and keep them real and doable, avoiding very difficult implementations that are not part of the core functionality of the application, and try to do them only when the core is done.
+
+## 4. Video
+https://youtu.be/nyocKOpG1g4
