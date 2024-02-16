@@ -57,47 +57,47 @@ At first, we are only planning to have two external integrations in NAX. Which c
 
 ## 3.2 Functions
 
-- The web app shall display daily habits.
-- The web app shall track habit completion throughout the week.
-- The web app shall provide the users with the ability to create a daily habit.
-- The web app shall remind users about their daily habits.
-- The web app shall provide the users with the ability to delete a daily habit that was already created.
-- The web app shall provide the users with the ability to edit a daily habit that was already created.
-- The web app shall provide the user with the ability to prioritize some habits that were already created.
-- After creating a habit the web app shall save it in the database within 1 second.
-- The web app shall support user authentication including sign-up functionality.
-- The web app shall provide the users with the ability to logout themselves.
-- The web app should authenticate user’s credentials within 2 seconds with ideal conditions.
-- After a user is registered the web app should create some default habits as recommendation.
-- The web app should display weekly habits.
-- The web app should provide the users with the ability to create each weekly habit.
-- The web app should provide the users with the ability to delete a weekly habit that was already created.
-- The web app should provide the users with the ability to edit a weekly habit that was already created.
-- After an user accepts TOS, the web app should collect info from the user’s habits to see which are the most common.
-- The web app could be able to integrate a calendar from Google calendar API.
-- The web app could update a pool of new habits each month for user recommendation using AI.
-- If the user pays a membership, the web app could recommend strategies to implement habits powered by AI and based on the user’s data.
+- **FN-01** - The web app shall display daily habits.
+- **FN-02** - The web app shall track habit completion throughout the week.
+- **FN-03** - The web app shall provide the users with the ability to create a daily habit.
+- **FN-04** - The web app shall remind users about their daily habits.
+- **FN-05** - The web app shall provide the users with the ability to delete a daily habit that was already created.
+- **FN-06** - The web app shall provide the users with the ability to edit a daily habit that was already created.
+- **FN-07** - The web app shall provide the user with the ability to prioritize some habits that were already created.
+- **FN-08** - After creating a habit the web app shall save it in the database within 1 second.
+- **FN-09** - The web app shall support user authentication including sign-up functionality.
+- **FN-10** - The web app shall provide the users with the ability to logout themselves.
+- **FN-11** - The web app should authenticate user’s credentials within 2 seconds with ideal conditions.
+- **FN-12** - After a user is registered the web app should create some default habits as recommendation.
+- **FN-13** - The web app should display weekly habits.
+- **FN-14** - The web app should provide the users with the ability to create each weekly habit.
+- **FN-15** - The web app should provide the users with the ability to delete a weekly habit that was already created.
+- **FN-16** - The web app should provide the users with the ability to edit a weekly habit that was already created.
+- **FN-17** - After an user accepts TOS, the web app should collect info from the user’s habits to see which are the most common.
+- **FN-18** - The web app could be able to integrate a calendar from Google calendar API.
+- **FN-19** - The web app could update a pool of new habits each month for user recommendation using AI.
+- **FN-20** - If the user pays a membership, the web app could recommend strategies to implement habits powered by AI and based on the user’s data.
 
 ## 3.3 Usability requirements
-- The web app shall be consistent in all its visual structure, using the same style and color palette.
-- The web app shall load quickly in any device connected to a stable internet connection.
-- The web app should provide clear feedback when actions are taken like add or delete a habit to confirm that the action was successful.
-- The web app should control errors giving clear and useful error messages.
-- The web app should create a habit within 2 seconds under normal load conditions.
+- **US-01** - The web app shall be consistent in all its visual structure, using the same style and color palette.
+- **US-02** - The web app shall load quickly in any device connected to a stable internet connection.
+- **US-03** - The web app should provide clear feedback when actions are taken like add or delete a habit to confirm that the action was successful.
+- **US-04** - The web app should control errors giving clear and useful error messages.
+- **US-05** - The web app should create a habit within 2 seconds under normal load conditions.
 
 ## 3.4 Performance requirements
-- The web app shall load the home page within 3 seconds after login, displaying all current habits and their completion statuses.
-- The web app shall save a user habit into DB within 2 seconds under normal conditions
-- The web app should optimize the database queries to retrieve habit data within 500 milliseconds ensuring fast response times for user interactions
-- The web app should support concurrent processing of at least 20 habit creation/deletion/editing requests per second, ensuring scalability under heavy under interactions.
-- The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
+- **PF-01** - The web app shall load the home page within 3 seconds after login, displaying all current habits and their completion statuses.
+- **PF-02** - The web app shall save a user habit into DB within 2 seconds under normal conditions
+- **PF-03** - The web app should optimize the database queries to retrieve habit data within 500 milliseconds ensuring fast response times for user interactions
+- **PF-04** - The web app should support concurrent processing of at least 20 habit creation/deletion/editing requests per second, ensuring scalability under heavy under interactions.
+- **PF-05** - The web app could aim to keep server responses times below 1 second for 90% of requests, optimizing overall user experience
 
 ## 3.5 Logical database requirements
-- The User entity must be related to habit entity in a 1 to 0 or many relationship, since a user can have up to 10 habits at once. 
-- The habit and task relationship must be 1 to many since this entity is to check and store when a habit has been completed.
-- Since the habit table will be the most frequently used, the system must be able to handle a lot of activity.
-- The user must be able to always have access to the habits it is connected with, since a user can check at any time.
-- Users must be constrained to only 15 habits in the first iteration to allow an easier handling of the database.
+- **DB-01** - The User entity must be related to habit entity in a 1 to 0 or many relationship, since a user can have up to 10 habits at once. 
+- **DB-02** - The habit and task relationship must be 1 to many since this entity is to check and store when a habit has been completed.
+- **DB-03** - Since the habit table will be the most frequently used, the system must be able to handle a lot of activity.
+- **DB-04** - The user must be able to always have access to the habits it is connected with, since a user can check at any time.
+- **DB-05** - Users must be constrained to only 15 habits in the first iteration to allow an easier handling of the database.
 
 ## 3.6 Design constraints
 NAX is a project designed for being a website, that means it shall be responsive for both desktop and mobile. We will be using the last versions of any technology and library we use, trying to keep them up to date, but sometimes it will be inevitable to keep old versions in order to avoid a lot of re-programming.
