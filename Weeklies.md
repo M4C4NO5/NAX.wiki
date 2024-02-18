@@ -78,12 +78,22 @@
 3. Is there any obstacle?
 
 <details>
+<summary>Daniel Correa</summary>
+
+1. Our main focus was writing documentation for Deriverable 1. Also, we all recorded the video and I edited it.
+
+2. I'm going to implement React into the project, to start developing in Django as an API and creating React components with the HTML we've already done. Also, I'll integrate all the components we have at the moment to create a functional view of daily habits.
+
+3. Personally, I don't see many obstacles looking forward, it may be difficult to integrate all components and add more functionality to the daily view in such time, but I think I can manage it.
+</details>
+
+<details>
 <summary>Miguel Salinas</summary>
 
 1. Last week, we spent most time working on the documentation. We set an idea to create our database.
 
 2. This week, we are going to create the form that allows users to create the daily habits. We also want to finish the daily view.
 
-3. I doubt my abilities, but i want to learn django and react to apply that knowledge into our project.
+3. I doubt my abilities, but I want to learn Django and React to apply that knowledge into our project.
 
 </details>
