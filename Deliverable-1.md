@@ -35,8 +35,8 @@ We haven't done any survey so far, but we personally know about many fellow stud
 In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
 - Django
     - https://docs.djangoproject.com/en/5.0/
-- Django-Components (library-package)
-    - https://pypi.org/project/django-components/
+- Django-REST-framework (library-package)
+    - https://www.django-rest-framework.org
 - HTML
     - https://developer.mozilla.org/en-US/docs/Web/HTML
 - CSS
@@ -45,6 +45,8 @@ In terms of development, we will be using the following technologies and librari
     - https://tailwindcss.com/docs/installation
 - JavaScript
     - https://developer.mozilla.org/en-US/docs/Web/javascript
+- React
+    - https://react.dev/
 
 # 3. Specific requirements
 
@@ -57,7 +59,7 @@ At first, we are only planning to have two external integrations in NAX. Which c
 
 ## 3.2 Functions
 
-- **FN-01** - The web app shall display daily habits.
+- **FN-01** - The web app shall display logged user's daily habits.
 - **FN-02** - The web app shall track habit completion throughout the week.
 - **FN-03** - The web app shall provide the users with the ability to create a daily habit.
 - **FN-04** - The web app shall remind users about their daily habits.
@@ -69,7 +71,7 @@ At first, we are only planning to have two external integrations in NAX. Which c
 - **FN-10** - The web app shall provide the users with the ability to logout themselves.
 - **FN-11** - The web app should authenticate user’s credentials within 2 seconds with ideal conditions.
 - **FN-12** - After a user is registered the web app should create some default habits as recommendation.
-- **FN-13** - The web app should display weekly habits.
+- **FN-13** - The web app should display logged user's weekly habits.
 - **FN-14** - The web app should provide the users with the ability to create each weekly habit.
 - **FN-15** - The web app should provide the users with the ability to delete a weekly habit that was already created.
 - **FN-16** - The web app should provide the users with the ability to edit a weekly habit that was already created.
