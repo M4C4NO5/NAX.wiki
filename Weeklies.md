@@ -78,6 +78,16 @@
 3. Is there any obstacle?
 
 <details>
+<summary>Daniel Arango</summary>
+
+1. Most of the time was making the deliverable 1.
+
+2. We decided to develop the front-end of the project using the React library for javascript, it comes with some new challenges but nothing i can't overcome, my main task is to make the form to create a new habit for the view so we can deliver the MVP for sprint 1.
+
+3. React seems kind of scary at the moment, and seeing my grasp on tailwind is pretty loose things aren't looking so easy, but at least i have experience with Django so i'll try to do back-end related stuff.
+</details>
+
+<details>
 <summary>Daniel Correa</summary>
 
 1. Our main focus was writing documentation for Deriverable 1. Also, we all recorded the video and I edited it.
