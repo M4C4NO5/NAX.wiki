@@ -126,9 +126,7 @@
 <details>
 <summary>Daniel Correa</summary>
 1. I did various React components and its API Rest integration with Django. Also, integrate them as complete functional views 
-
 2. This following week we are going to plan Sprint 2, taking into account the retrospective and continue development if we have the time.
-
 3. I don't see major problems so far, we are pretty comfortable with what we have for Sprint 1.
 
 </details>
