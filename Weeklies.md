@@ -107,3 +107,28 @@
 3. I doubt my abilities, but I want to learn Django and React to apply that knowledge into our project.
 
 </details>
+
+
+## Weekly 3 - 15/02/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+
+</details>
+
+<details>
+<summary>Miguel Salinas</summary>
+
+1. I spend most of the time coding on the project because of this week is the delivery of the first sprint
+2. This week, we spend most of the time searching information about the connection between Django rest API and React
+3. Some bugs while we were working on the connection between React and Django
+</details>
