@@ -116,11 +116,11 @@
 
 <details>
 <summary>Daniel Arango</summary>
-1. We worked towards the MVP for sprint. I learned the basics of react and components.
+ 1. We worked towards the MVP for sprint. I learned the basics of react and components.
 
-2. This week I'm going to research how to implement reminders within the app.
+ 2. This week I'm going to research how to implement reminders within the app.
 
-3. For now I'm very happy with what we have for sprint 1, I don't see any notable obstacle.
+ 3. For now I'm very happy with what we have for sprint 1, I don't see any notable obstacle.
 </details>
 
 <details>
