@@ -109,14 +109,16 @@
 </details>
 
 
-## Weekly 3 - 15/02/2024
+## Weekly 4 - 22/02/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
 
 <details>
 <summary>Daniel Arango</summary>
-
+1. We worked towards the MVP for sprint 1. I learned the basics of react and components.
+2. This week I'm going to research how to implement reminders within the app.
+3. For now I'm very happy with what we have for sprint 1, I don't see any notable obstacle.
 </details>
 
 <details>
