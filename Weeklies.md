@@ -138,3 +138,13 @@
 2. This week, we spend most of the time searching information about the connection between Django rest API and React
 3. Some bugs while we were working on the connection between React and Django
 </details>
+
+## Retrospective
+- What should we keep doing?
+  - We had great communication, teamwork and personal productivity, that's why the progress of development was smooth for all of us. We didn't leave things for last minute, avoiding stress.
+- What should we start doing?
+  - We should start planning better all functionalities (design, integration, interactivity) in order to avoid double work.
+- What should we avoid doing?
+  - We should avoid delegate tasks by general ideas (back-end, front-end, database), instead of assigning some requisites to each developer.
+
+# Sprint 2
