@@ -154,11 +154,18 @@
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+1. I added the function to delete habits, explored a bit of React documentation and finally we started tinkering with the Sprint planning.
+2. I'll start development on the update habit functionality and the reminding system.
+3. For now, no notable obstacles.
+</details>
 
 <details>
 <summary>Miguel Salinas</summary>
 
-1. I searched for  information about react components that we would use in this sprint
-2. I am going to organize my tasks and i want to start developing it
-3. Currently, i don't have any problem, i only have uncertainly
+1. I searched for  information about react components that we would use in this sprint, also, as a group we did the planning for Sprint 2.
+2. I am going to organize my tasks and i want to start developing it.
+3. Currently, i don't have any problem, i only have uncertainty.
 </details>
