@@ -148,3 +148,17 @@
   - We should avoid delegate tasks by general ideas (back-end, front-end, database), instead of assigning some requisites to each developer.
 
 # Sprint 2
+
+
+## Weekly 1 - 29/02/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+
+<details>
+<summary>Miguel Salinas</summary>
+
+1. I searched for  information about react components that we would use in this sprint
+2. I am going to organize my tasks and i want to start developing it
+3. Currently, i don't have any problem, i only have uncertainly
+</details>
