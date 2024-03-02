@@ -163,6 +163,14 @@
 </details>
 
 <details>
+<summary>Daniel Correa</summary>
+1. We planned the Sprint 2, assigned tasks, but I focused mainly in solving some bugs we encountered from past Sprint.
+2. This week I'm going to focus on developing my assigned requisite, continue debugging everything and helping any teammate if needed.
+3. I don't see major problems so far.
+
+</details>
+
+<details>
 <summary>Miguel Salinas</summary>
 
 1. I searched for  information about react components that we would use in this sprint, also, as a group we did the planning for Sprint 2.
