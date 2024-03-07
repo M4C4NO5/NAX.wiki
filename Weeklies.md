@@ -195,7 +195,7 @@
 
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
-1. We made some changes in the Sprint Planning because of teacher recommendations. We did a meeting with the group of project design that has been assigned to us.
+ 1. We made some changes in the Sprint Planning because of teacher recommendations. We did a meeting with the group of project design that has been assigned to us.
 
 2. I am going to start with the development of the tasks that have been assigned to me for this Sprint.
 
