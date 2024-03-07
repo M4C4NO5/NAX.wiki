@@ -177,3 +177,25 @@
 2. I am going to organize my tasks and i want to start developing it.
 3. Currently, i don't have any problem, i only have uncertainty.
 </details>
+
+
+## Weekly 1 - 29/02/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+1. We made some changes in the Sprint Planning because of teacher recommendations. We did a meeting with the group of project design that has been assigned to us.
+2. I am going to start with the development of the tasks that have been assigned to me for this Sprint.
+3. Currently, i don't have any problem.
+</details>
