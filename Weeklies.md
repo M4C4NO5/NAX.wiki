@@ -179,7 +179,7 @@
 </details>
 
 
-## Weekly 1 - 29/02/2024
+## Weekly 2 - 07/03/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
