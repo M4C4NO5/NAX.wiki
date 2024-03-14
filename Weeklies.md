@@ -225,6 +225,7 @@
 
 </details>
 
+<details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
 1. I finished my assigned tasks, after this i solve some problems that had had affecting the daily habits view.
