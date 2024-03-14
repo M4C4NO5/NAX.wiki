@@ -186,6 +186,12 @@
 <details>
 <summary>Daniel Arango</summary>
 
+1. After meeting with the teacher, we made some changes to the sprint planning we decided to not work on the update habit requisite, so that's scrapped.
+
+2. I'll finish the delete habit requisite, since it's pretty ugly for now.
+
+3. None major problems come to mind.
+
 </details>
 
 <details>
@@ -210,6 +216,12 @@
 3. Is there any obstacle?
 <details>
 <summary>Daniel Arango</summary>
+
+1. Finally, after much tinkering with libraries, i finished the button placement for habit deletion, also the requisite for habit duplication has been completed, so that's fun.
+
+2. I'll help Daniel with the reminding system and Miguel with some minor view issues.
+
+3. No problems for now!
 
 </details>
 
