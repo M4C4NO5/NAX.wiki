@@ -196,7 +196,11 @@
 
 <details>
 <summary>Daniel Correa</summary>
+1. We met with the teacher and fixed some things about the sprint planning as we gave another thought to the priority of some requisites.
 
+2. I'll start making and thinking of the reminder and notification system. The libraries and API we can use.
+
+3, I don't see a lot of problems so far. 
 </details>
 
 <details>
@@ -223,6 +227,15 @@
 
 3. No problems for now!
 
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+1. I searched information about Whatsapp API and its requisites (register as Meta developer, etc.) to use as our reminder and notification system.
+
+2. I'll continue developing the reminder system and integrate the API.
+
+3. I see as a problem the possible pricing that the API will have, since Meta and Whatsapp are not clear about it.
 </details>
 
 <details>
