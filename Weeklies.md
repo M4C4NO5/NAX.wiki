@@ -203,3 +203,22 @@
 3. Currently, i don't have any problem.
 
 </details>
+
+## Weekly 3 - 14/03/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+</details>
