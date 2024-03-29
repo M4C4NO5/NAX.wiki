@@ -261,10 +261,14 @@
 
 <details>
 <summary>Daniel Correa</summary>
+
 1. I realized the Whatsapp API was a little greedy approach, so we redefined that requisite to use push notifications, which, at the end, serve the same purpose.
+
 2. I will implement push notifications in the app, with a button to manually generate notifications to each habit.
+
 3. The Whatsapp API was a obstacle and now we don't have that much time to implement other thing, but I think isn't that difficult.
 
+</details>
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
