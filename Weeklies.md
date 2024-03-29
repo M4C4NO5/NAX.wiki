@@ -261,10 +261,20 @@
 
 <details>
 <summary>Daniel Correa</summary>
-
+1. I realized the Whatsapp API was a little greedy approach, so we redefined that requisite to use push notifications, which, at the end, serve the same purpose.
+2. I will implement push notifications in the app, with a button to manually generate notifications to each habit.
+3. The Whatsapp API was a obstacle and now we don't have that much time to implement other thing, but I think isn't that difficult.
 
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
 
 </details>
+
+## Retrospective
+- What should we keep doing?
+  - We had great communication, teamwork and personal productivity, that's why the progress of development was smooth for all of us. Also, we planned ahead requisites and functionalities, leading to better understanding of the needs of the project.
+- What should we start doing?
+  - We should start managing our time better, because it affects the productivity process and causes stress.
+- What should we avoid doing?
+  - We should avoid procrastination which leads to a rushed process of development at the end of the deadline.
