@@ -248,3 +248,23 @@
 3. I had some problems when i was catching mistakes on the creation of habits.
 
 </details>
+
+## Weekly 4 - 20/03/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+
+</details>
