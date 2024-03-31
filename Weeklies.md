@@ -271,7 +271,11 @@
 </details>
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
+1: I realized about some mistakes on React views, and then i searched how to fix it
 
+2: I will spend time searching how to implement the login using Django Rest Api
+
+3: I didn't have any problems, i am hoping for a clean Sprint
 
 </details>
 
