@@ -256,6 +256,11 @@
 <details>
 <summary>Daniel Arango</summary>
 
+1. Not much, just finished some visual stuff.
+
+2. I will research about logins using Django and the rest API.
+
+3. No problems come to mind.
 
 </details>
 
