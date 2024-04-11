@@ -313,11 +313,19 @@
 
 <details>
 <summary>Daniel Correa</summary>
+
+1: Last week we did the sprint planning and gave some thought to how I'm going to do my assigned tasks.
+
+2: Start developing the frontend side of the habit streak, making impact and attraction for user to use and increment it.
+
+3: No problems so far. 
+
 </details>
+
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
-1: I Last week, i searched for information about Login connection between React and Django using Django Rest Api (Library)
+1: Last week, i searched for information about Login connection between React and Django using Django Rest Api (Library)
 
 2: This week, i'm going to design our next Sprint structure, having as basis the advices that we had on the last Sprint
 
@@ -333,9 +341,9 @@
 <details>
 <summary>Daniel Arango</summary>
 
-1: Last week i only researched about the login, it's kind of tricky, i also tried to implement the habit edition.
+1: Last week I only researched about the login, it's kind of tricky, I also tried to implement the habit edition.
 
-2: This week i don't think i'll be able to work too much on the project.
+2: This week I don't think I'll be able to work too much on the project.
 
 3: I found myself underestimating the time it took to work on other exams/assignments; this week is pretty full of those.
 
@@ -344,7 +352,15 @@
 
 <details>
 <summary>Daniel Correa</summary>
+
+1: Last week, I did the frontend side of the habit strike requisite, integrating it in the home view, aside the habit list.
+
+2: This week, I'm going to start implementing functionality to that habit strike, handling in which cases the strike is continued or ended. 
+
+3: No problems so far.
+
 </details>
+
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
