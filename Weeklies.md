@@ -302,6 +302,12 @@
 <details>
 <summary>Daniel Arango</summary>
 
+1: Last week we did the sprint planning.
+
+2: This week i will help Miguel with the login/users part.
+
+3: No problems for now.
+
 
 </details>
 
@@ -326,6 +332,12 @@
 3. Is there any obstacle?
 <details>
 <summary>Daniel Arango</summary>
+
+1: Last week i only researched about the login, it's kind of tricky, i also tried to implement the habit edition.
+
+2: This week i don't think i'll be able to work too much on the project.
+
+3: I found myself underestimating the time it took to work on other exams/assignments; this week is pretty full of those.
 
 
 </details>
