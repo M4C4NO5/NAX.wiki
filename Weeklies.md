@@ -293,3 +293,54 @@
   - We should start managing our time better, because it affects the productivity process and causes stress.
 - What should we avoid doing?
   - We should avoid procrastination which leads to a rushed process of development at the end of the deadline.
+
+# Sprint 3
+## Weekly 1 - 04/04/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+</details>
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1: I Last week, i searched for information about Login connection between React and Django using Django Rest Api (Library)
+
+2: This week, i'm going to design our next Sprint structure, having as basis the advices that we had on the last Sprint
+
+3: I didn't have problems yet, i'm looking for an amazing Sprint 
+
+
+</details>
+
+## Weekly 2 - 11/04/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+</details>
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1: I keep searching information about login connection with Django due to we have our login design on React.
+
+2: This week, i am going to start developing my designed issues on this Sprint.
+
+3: I have not had problems yet
+
+
+</details>
