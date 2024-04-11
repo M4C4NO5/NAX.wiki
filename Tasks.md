@@ -59,3 +59,23 @@ Unlike Notion our product is designed to keep record of past days/weeks habits t
 # High Level Design
 
 ![Usuario](https://github.com/M4C4NO5/NAX/assets/139782321/beb5a712-ec0d-493e-a445-a98917b5aec0)
+
+
+# UI Kit
+
+## Paleta de Colores
+![palette](https://github.com/M4C4NO5/NAX/assets/90290136/31ac85d1-b96e-478b-82cc-b9d3d26d2039)
+
+## Fuente
+https://fonts.google.com/specimen/Poppins
+Example:
+![image](https://github.com/M4C4NO5/NAX/assets/90290136/c1452978-ae30-41e1-b311-e1db54f5e18d)
+
+## Slogan
+Navigate achieve eXcellence
+
+## Logo
+![logo_wide](https://github.com/M4C4NO5/NAX/assets/90290136/77ca732c-8c87-4e31-9ec1-86faef7e028c)
+
+## Icon
+![icon](https://github.com/M4C4NO5/NAX/assets/90290136/6898a5a6-94f3-4e5e-b055-5b16e467131c)
