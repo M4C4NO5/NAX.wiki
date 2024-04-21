@@ -1,6 +1,7 @@
 # 1. Architecture Data
 
 ## 1.1 Deployment diagram
+![DeploymentDiagram drawio](https://github.com/M4C4NO5/NAX/assets/139782321/6b480bfb-ca04-4bac-a0b3-d1777f36be1d)
 
 ## 1.2 Component diagram
 
