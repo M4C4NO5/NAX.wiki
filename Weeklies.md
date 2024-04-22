@@ -374,12 +374,18 @@
 </details>
 
 
-## Weekly 2 - 11/04/2024
+## Weekly 3 - 18/04/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
 <details>
 <summary>Daniel Arango</summary>
+
+1. Last week i worked on edit a habit requirement, also helped out a bit with the data analysis req.
+
+2. This week i'll fix some visual bugs.
+
+3. I had some problems with git, but i mostly solved them.
 
 </details>
 
