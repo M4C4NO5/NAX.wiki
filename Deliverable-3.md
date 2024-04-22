@@ -6,8 +6,8 @@
 ## 1.2 Component diagram
 ![image](https://github.com/M4C4NO5/NAX/assets/115575442/43302f34-87cc-45a4-b9a1-57f6e457e6e2)
 
-
 ## 1.3 Data model
+![WhatsApp Image 2024-03-14 at 6 18 12 AM](https://github.com/M4C4NO5/NAX/assets/90290136/b68b9b59-b6dd-412e-98a2-4cdedc1c1a81)
 
 # 2. Corporate Image
 ## Color palette
@@ -28,13 +28,6 @@ Navigate achieve eXcellence
 ![icon](https://github.com/M4C4NO5/NAX/assets/90290136/6898a5a6-94f3-4e5e-b055-5b16e467131c)
 
 # 3. Repository
+https://github.com/M4C4NO5/NAX
 
 # 4. Video
-
-# 5. Project Management
-
-## 5.1 Backlog
-
-## 5.2 Weekly Meetings
-
-## 5.3 Retrospective
