@@ -4,7 +4,9 @@
 ![DeploymentDiagram drawio](https://github.com/M4C4NO5/NAX/assets/139782321/6b480bfb-ca04-4bac-a0b3-d1777f36be1d)
 
 ## 1.2 Component diagram
-![image](https://github.com/M4C4NO5/NAX/assets/115575442/43302f34-87cc-45a4-b9a1-57f6e457e6e2)
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/237428ec-69e0-4576-af07-4b0e5d5c3ef7)
+
+Changes: Added the component "Data Analysis" which takes information from user's habits to create a list and show the most common habits among them.
 
 ## 1.3 Data model
 ![WhatsApp Image 2024-03-14 at 6 18 12 AM](https://github.com/M4C4NO5/NAX/assets/90290136/b68b9b59-b6dd-412e-98a2-4cdedc1c1a81)
