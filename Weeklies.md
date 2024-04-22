@@ -372,3 +372,28 @@
 
 
 </details>
+
+
+## Weekly 2 - 11/04/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1. Last week i began developing the Auth, i fixed some mistakes on the models structure
+
+2. This week, i'm going to search any problem that NAX could have
+
+3. I had a lot of problems with the login. But, we have been able to fix it.
+</details>
