@@ -392,6 +392,12 @@
 <details>
 <summary>Daniel Correa</summary>
 
+1. Last week, I did all the visual implementation for the habit streak, integrating it in the home page alongside the daily habit list.
+
+2. This week I'm going to develop full functionality for that streak, counting how many days some user had completed all their habits.
+
+3. No problems at the moment.
+
 </details>
 
 <details>
@@ -402,4 +408,29 @@
 2. This week, i'm going to search any problem that NAX could have
 
 3. I had a lot of problems with the login. But, we have been able to fix it.
+</details>
+
+## Weekly 4 - 24/04/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+<details>
+<summary>Daniel Correa</summary>
+
+1. I finished and integrated the habit streak functionality. Also, I helped both my teammates with some problems they encountered, but we successfully solved them.
+
+2. Look ahead onto the next Sprint, taking into account any feedback we get during the week.
+
+3. No problems for now.
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
 </details>
