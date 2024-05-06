@@ -419,6 +419,12 @@
 
 </details>
 
+1. We finished the requirements for this sprint.
+
+2. Hopefully we can finish al requirements and deploy for this last sprint.
+
+3. No problems that i can thimk of.
+
 <details>
 <summary>Daniel Correa</summary>
 
