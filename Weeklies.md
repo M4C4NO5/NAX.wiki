@@ -410,7 +410,7 @@
 3. I had a lot of problems with the login. But, we have been able to fix it.
 </details>
 
-## Weekly 4 - 24/04/2024
+## Weekly 4 - 25/04/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
@@ -439,4 +439,35 @@
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
+1. We finished the requirements for the third Sprint
+
+2. I have to search some bug. I helped to my friends with their tasks
+
+3. No problems for now
+</details>
+
+## Weekly 4 - 02/05/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+
+<details>
+<summary>Daniel Correa</summary>
+
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1. Last week, there were no changes in our progress
+
+2. We have to do our retrospective with respect to last Sprint. Divide tasks for this sprint
+
+3. No problems for now
 </details>
