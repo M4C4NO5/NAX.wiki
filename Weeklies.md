@@ -446,7 +446,17 @@
 3. No problems for now
 </details>
 
-## Weekly 4 - 02/05/2024
+## Retrospective
+- What should we keep doing?
+  - We had great communication, teamwork and personal productivity, that's why the progress of development was smooth for all of us. Also, we planned ahead requisites and functionalities, leading to better understanding of the needs of the project.
+- What should we start doing?
+  - We should start fixing and refactoring possible bugs and bad usability cases.
+- What should we avoid doing?
+  - We should avoid procrastination which leads to a rushed process of development at the end of the deadline.
+
+# Sprint 4
+
+## Weekly 1 - 02/05/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
