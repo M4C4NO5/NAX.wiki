@@ -30,7 +30,7 @@
 
 ## 3.1 Deployment view
 
-![image](https://github.com/M4C4NO5/NAX/assets/115575442/8f89d2ff-dae0-45f6-8a1f-d2865647735f)
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/e2fe61f6-b823-4cb7-823e-edd0b8a0dd47)
 
 ## 3.2 Implementation view
 
