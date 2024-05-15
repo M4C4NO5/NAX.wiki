@@ -2,26 +2,26 @@
 
 | Requirement identifier    | Requirement        | Developed (Yes/No) |
 | ------------------------- | ---------------------------------------- | --- |
-| FN-01                     | Daily view                               | Yes |
-| FN-02                     | Habit tracking                           | Yes |
-| FN-03                     | Habit creation                           | Yes |
-| FN-04                     | Habit reminder                           | Yes |
-| FN-05                     | Habit deletion                           | Yes |
-| FN-06                     | Edit a Habit                             | Yes |
-| FN-07                     | Habit prioritizing                       | Yes |
-| FN-08                     | Speed storage in DataBase                | Yes |
-| FN-09                     | User authentication                      | Yes |
-| FN-10                     | Logout action                            | Yes |
-| FN-11                     | Collect info from user's habits          | Yes |
-| FN-12                     | Default habit recommendation             | Yes |
-| FN-13                     | Display weekly habits                    | No  |
-| FN-14                     | Create weekly habits                     | No  |
-| FN-15                     | Delete weekly habits                     | No  |
-| FN-16                     | Edit weekly habits                       | No  |
-| FN-17                     | Integrate Google calendar                | Yes |
-| FN-18                     | Integrate AI created habits              | No  |
-| FN-19                     | Recommend strategies to implement habits | No  |
-| FN-20                     | Habit streak                             | Yes |
+| FN-01                     | The web app shall display logged user's daily habits.  | Yes |
+| FN-02                     | The web app shall track habit completion throughout the week.  | Yes |
+| FN-03                     | The web app shall provide the users with the ability to create a daily habit.  | Yes |
+| FN-04                     | The web app shall remind users about their daily habits. | Yes |
+| FN-05                     | The web app shall provide the users with the ability to delete a daily habit that was already created. | Yes |
+| FN-06                     | The web app shall provide the users with the ability to edit a daily habit that was already created. | Yes |
+| FN-07                     | The web app shall provide the user with the ability to prioritize some habits that were already created.                      | Yes |
+| FN-08                     | After creating a habit the web app shall save it in the database within 1 second | Yes |
+| FN-09                     | The web app shall support user authentication including sign-up functionality. | Yes |
+| FN-10                     | The web app shall provide the users with the ability to logout themselves. | Yes |
+| FN-11                     | The web app should collect information from the user’s habits to see which are the most common among the users. | Yes |
+| FN-12                     | After a user is registered the web app should create some default habits as recommendation. | Yes |
+| FN-13                     | The web app should display logged user's weekly habits. | No  |
+| FN-14                     | The web app should provide the users with the ability to create each weekly habit. | No  |
+| FN-15                     | The web app should provide the users with the ability to delete a weekly habit that was already created. | No  |
+| FN-16                     | The web app should provide the users with the ability to edit a weekly habit that were already created. | No  |
+| FN-17                     | The web app could be able to integrate a calendar from Google calendar API. | Yes |
+| FN-18                     | The web app could update a pool of new habits each month for user recommendation using AI | No  |
+| FN-19                     | If the user pays a membership, the web app could recommend strategies to implement habits powered by AI and based on the user’s data. | No  |
+| FN-20                     | The web app should be able to show a streak if they consistently complete all daily habits for 21 days. | Yes |
 
 
 # 2. Infographic
