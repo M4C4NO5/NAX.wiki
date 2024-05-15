@@ -14,4 +14,8 @@
 
 # 5. Future work
 
-# 6. Video
+# 6. Repository
+https://github.com/M4C4NO5/NAX/
+
+# 7. Video
+
