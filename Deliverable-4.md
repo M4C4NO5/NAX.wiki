@@ -30,11 +30,24 @@
 
 ## 3.1 Deployment view
 
+![DeploymentDiagram drawio](https://github.com/M4C4NO5/NAX/assets/139782321/6b480bfb-ca04-4bac-a0b3-d1777f36be1d)
+
 ## 3.2 Implementation view
+
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/237428ec-69e0-4576-af07-4b0e5d5c3ef7)
 
 ## 3.3 Data model
 
+![WhatsApp Image 2024-03-14 at 6 18 12 AM](https://github.com/M4C4NO5/NAX/assets/90290136/b68b9b59-b6dd-412e-98a2-4cdedc1c1a81)
+
+
 # 4. Usability analysis
+
+| Comment     | Possible improvement action | Improvement implementation |
+| ------------------------------------------------------------------- | ----------------------------------------- | ----|
+| "I'd like if the habits had a description, for more complex habits" | Create a different way to expand on habit | Yes |
+| "The habits should have a time range, instead of a static hour"     | Create an hour range for all habits       | Yes |
+|                                                                     |                                           |     |
 
 # 5. Future work
 
