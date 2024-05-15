@@ -30,7 +30,7 @@
 
 ## 3.1 Deployment view
 
-![DeploymentDiagram drawio](https://github.com/M4C4NO5/NAX/assets/139782321/6b480bfb-ca04-4bac-a0b3-d1777f36be1d)
+![image](https://github.com/M4C4NO5/NAX/assets/115575442/8f89d2ff-dae0-45f6-8a1f-d2865647735f)
 
 ## 3.2 Implementation view
 
