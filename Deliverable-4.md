@@ -52,6 +52,8 @@
 
 # 5. Future work
 
+In the near future we are going to develop all the requirements we decided were not needed for the MVP, starting with the Weekly habits, after developing the weekly habit view and creating, deleting and editing weekly habits, we will implement AI to support habit recommendation and strategies.
+
 # 6. Repository
 https://github.com/M4C4NO5/NAX/
 
