@@ -48,6 +48,7 @@
 | "I'd like if the habits had a description, for more complex habits" | Create a different way to expand on habit | Yes |
 | "The habits should have a time range, instead of a static hour"     | Create an hour range for all habits       | Yes |
 |                                                                     |                                           |     |
+|                                                                     |                                           |     |
 
 # 5. Future work
 
