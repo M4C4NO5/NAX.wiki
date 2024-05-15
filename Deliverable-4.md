@@ -1,5 +1,13 @@
 # 1. Project requirements
 
+| Requirement identifier    | Requirement | Developed (Yes/No) |
+| ------------------------- | ----------- | ------------------ |
+| FN-01                     | Title       |  |
+| FN-02                     | Text        |  |
+|                           |             |  |
+|                           |             |  |
+|                           |             |  |
+
 # 2. Infographic
 
 # 3. System design
