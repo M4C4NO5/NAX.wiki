@@ -47,8 +47,8 @@
 | ------------------------------------------------------------------- | ----------------------------------------- | ----|
 | "I'd like if the habits had a description, for more complex habits" | Create a different way to expand on habit | Yes |
 | "The habits should have a time range, instead of a static hour"     | Create an hour range for all habits       | Yes |
-|                                                                     |                                           |     |
-|                                                                     |                                           |     |
+| "The input to add a habit is not clear of what to add"              | Add a placeholder to the input            | Yes |
+| "Habits at the same hour should generate some alert"                | Popup when creating overlapping habit     | Yes |
 
 # 5. Future work
 
