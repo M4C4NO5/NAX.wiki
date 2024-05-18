@@ -561,3 +561,11 @@
 3. Nothing for now.
 
 </details>
+
+## Retrospective
+•	What should we keep doing?
+o	At the end of the MVP we can reflect on the good that we did, we had great teamwork and task assignment, everyone felt comfortable with their requirements and no one felt like he had to do more than others.
+•	What should we start doing?
+o	We should probably start working on sprints from the start, since at least for the last 2 sprints, we prioritized other courses first and then worked on NAX, so we ended up doing everything in the last 2 weeks. We should start working with more anticipation.
+•	What should we avoid doing?
+o	We should avoid only testing the system by ourselves, it’s something we learned on this last sprint, since other people are more prone to find bugs in the system.
