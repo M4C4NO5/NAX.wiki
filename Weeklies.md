@@ -482,7 +482,7 @@
 3. No problems for now
 </details>
 
-## Weekly 1 - 02/05/2024
+## Weekly 2 - 9/05/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
@@ -508,7 +508,7 @@
 3. No problems for now
 </details>
 
-## Weekly 1 - 02/05/2024
+## Weekly 3 - 16/05/2024
 1. What did you do last week?
 2. What will you do this week?
 3. Is there any obstacle?
