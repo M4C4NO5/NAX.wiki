@@ -481,3 +481,55 @@
 
 3. No problems for now
 </details>
+
+## Weekly 1 - 02/05/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+
+<details>
+<summary>Daniel Correa</summary>
+
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1. Last week, there were no changes in our progress
+
+2. We have to do our retrospective with respect to last Sprint. Divide tasks for this sprint
+
+3. No problems for now
+</details>
+
+## Weekly 1 - 02/05/2024
+1. What did you do last week?
+2. What will you do this week?
+3. Is there any obstacle?
+<details>
+<summary>Daniel Arango</summary>
+
+</details>
+
+
+<details>
+<summary>Daniel Correa</summary>
+
+
+</details>
+
+<details>
+<summary>Miguel Ángel Cano Salinas</summary>
+
+1. Last week, there were no changes in our progress
+
+2. We have to do our retrospective with respect to last Sprint. Divide tasks for this sprint
+
+3. No problems for now
+</details>
