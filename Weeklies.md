@@ -423,7 +423,7 @@
 
 2. Hopefully we can finish al requirements and deploy for this last sprint.
 
-3. No problems that i can thimk of.
+3. No problems that i can think of.
 
 <details>
 <summary>Daniel Correa</summary>
@@ -463,12 +463,20 @@
 <details>
 <summary>Daniel Arango</summary>
 
-</details>
+1. There were no changes in this week.
 
+2. I will fix some bugs that exist on the home page
+
+3. Nothing for now
+</details>
 
 <details>
 <summary>Daniel Correa</summary>
+1. I searched information about Google Calendar integration
 
+2. I am going to keep searching for Google Calendar integration using python
+
+3. No problems at the moment!
 
 </details>
 
@@ -489,11 +497,21 @@
 <details>
 <summary>Daniel Arango</summary>
 
-</details>
+1. I fixed some bugs that appeared in the home page
 
+2. I will search information about dropdowns for our app
+
+3. No problems at the moment.
+</details>
 
 <details>
 <summary>Daniel Correa</summary>
+
+1. I searched about Google Calendar Integration using python
+
+2. I began to implement Google Calendar, additionally i did some changes on React
+
+3. Nothing for now
 
 
 </details>
@@ -501,9 +519,9 @@
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
-1. Last week, there were no changes in our progress
+1. Last week i did some changes on fronted because of implementing dropdown on home page
 
-2. We have to do our retrospective with respect to last Sprint. Divide tasks for this sprint
+2. I will search information about Google Integration to help with that specific task
 
 3. No problems for now
 </details>
@@ -514,6 +532,11 @@
 3. Is there any obstacle?
 <details>
 <summary>Daniel Arango</summary>
+1. I began implementing dropdown on the Home Page with Miguel
+
+2. I am going to fix the habit creation because of bugs
+
+3. Some bugs due to creating habits
 
 </details>
 
@@ -521,15 +544,20 @@
 <details>
 <summary>Daniel Correa</summary>
 
+1. I did the Google Calendar Integration for NAX, solving my assigned task
 
+2. I am going to fix the habit creation with Daniel because of severe damages
+
+3. No problems at the moment
 </details>
 
 <details>
 <summary>Miguel Ángel Cano Salinas</summary>
 
-1. Last week, there were no changes in our progress
+1. I implemented the dropdown of the home page of NAX
 
-2. We have to do our retrospective with respect to last Sprint. Divide tasks for this sprint
+2. I am going to help with general things to deliver the last Sprint
 
-3. No problems for now
+3. Nothing for now.
+
 </details>
