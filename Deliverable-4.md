@@ -25,6 +25,8 @@
 
 
 # 2. Infographic
+![htt](https://github.com/M4C4NO5/NAX/assets/115575442/bfbe467b-e6b8-4cb7-910a-b3ad77d75614)
+
 
 # 3. System design
 
