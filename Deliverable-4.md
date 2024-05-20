@@ -61,3 +61,5 @@ https://github.com/M4C4NO5/NAX/
 
 # 7. Video
 
+https://youtu.be/nxK_bnAk1C8
+
